@@ -1,6 +1,6 @@
 cask "klustr" do
-  version "0.94.0"
-  sha256 "71179205a475c8c20cbd0ec6f6e35af9a6dae359410756addff823ae9b72bb78"
+  version "0.94.1"
+  sha256 "414b957243e4f5c4952a415018db1f1452eb77737a40749c8390622c31b4f435"
 
   url "https://github.com/SametKUM/klustr/releases/download/v#{version}/klustr-v#{version}-darwin-arm64.tar.gz"
   name "Klustr"
